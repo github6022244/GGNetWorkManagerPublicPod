@@ -366,6 +366,7 @@
 				"${PODS_ROOT}/Target Support Files/Pods-GGNetWorkManagerPublic_Example/Pods-GGNetWorkManagerPublic_Example-frameworks.sh",
 				"${BUILT_PRODUCTS_DIR}/GGAFNetworking/GGAFNetworking.framework",
 				"${BUILT_PRODUCTS_DIR}/GGNetWorkManagerPublic/GGNetWorkManagerPublic.framework",
+				"${BUILT_PRODUCTS_DIR}/GGWindowManager/GGWindowManager.framework",
 				"${BUILT_PRODUCTS_DIR}/GGYTKNetwork/GGYTKNetwork.framework",
 				"${BUILT_PRODUCTS_DIR}/QMUIKit/QMUIKit.framework",
 			);
@@ -373,6 +374,7 @@
 			outputPaths = (
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GGAFNetworking.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GGNetWorkManagerPublic.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GGWindowManager.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GGYTKNetwork.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/QMUIKit.framework",
 			);

@@ -8,8 +8,8 @@
 
 Pod::Spec.new do |s|
   s.name             = 'GGNetWorkManagerPublic'
-  s.version          = '1.1.1'
-  s.summary          = 'iOS 网络管理器 GGNetWorkManager公有库'
+  s.version          = '1.1.2'
+  s.summary          = 'GGNetWorkManager'
 
 # This description is used to generate tags and improve search results.
 #   * Think: What does it do? Why did you write it? What is the focus?
@@ -18,7 +18,7 @@ Pod::Spec.new do |s|
 #   * Finally, don't worry about the indent, CocoaPods strips it!
 
   s.description      = <<-DESC
-TODO: Add long description of the pod here.
+iOS 网络管理器 GGNetWorkManager公有库
                        DESC
 
   s.homepage         = 'https://github.com/github6022244/GGNetWorkManagerPublicPod'
@@ -41,6 +41,7 @@ TODO: Add long description of the pod here.
   
   s.dependency 'GGAFNetworking'
   s.dependency 'GGYTKNetwork'
+  s.dependency 'GGWindowManager'
   
 #  s.subspec 'Define' do |dd|
 #      dd.source_files = 'GGNetWorkManagerPublic/Classes/Define/*.{h,m}'

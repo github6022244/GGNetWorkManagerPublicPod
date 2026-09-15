@@ -9,54 +9,14 @@
 #import "GGNetWorkManager.h"
 #import "YTKBaseRequest+AnimatingAccessory.h"
 #import <GGYTKNetwork/YTKNetworkConfig.h>
+#import "UIWindow+GG.h"
 
 @implementation GGNetWorkHelper
 
 #pragma mark ------------------------- Interface -------------------------
 #pragma mark --- 获取根window
 + (UIWindow *)getKeyWindow {
-    if (@available(iOS 13, *)) {
-        UIWindow *window = nil;
-        
-        UIScene * _Nonnull tmpSc = nil;
-        for (UIScene *obj in [[UIApplication sharedApplication] connectedScenes]) {
-            if (obj.activationState == UISceneActivationStateForegroundActive) {
-                tmpSc = obj;
-                break;
-            }
-        }
-        
-        UIWindowScene *curWinSc = (UIWindowScene *)tmpSc;
-        
-        for (UIWindow *w in curWinSc.windows) {
-            if (w.isKeyWindow) {
-                window = w;
-            }
-        }
-          
-        if (window) {
-            return window;
-        } else {
-            NSLog(@"\n没有在 Scenes 中找到 window, 从 Application windows 中查找 keyWindow");
-            return [self _getLastWindowInWindowsArray];
-        }
-    } else {
-        NSLog(@"\n iOS 13 以下从 Application windows 中查找 keyWindow");
-       return [self _getLastWindowInWindowsArray];
-   }
-}
-
-/// 获取 window
-+ (UIWindow *)_getLastWindowInWindowsArray {
-    NSArray *windowsArray = [[UIApplication sharedApplication] windows];
-    
-    for (UIWindow *window in windowsArray) {
-        if (window.isKeyWindow) {
-            return window;
-        }
-    }
-    
-    return windowsArray.firstObject;
+    return [UIWindow getKeyWindow];
 }
 
 #pragma mark --- 获取打印网络请求字符串
