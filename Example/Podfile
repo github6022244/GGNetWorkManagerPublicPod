@@ -1,12 +1,12 @@
-source 'https://github.com/CocoaPods/Specs.git'
+source 'https://github.com/github6022244/GGPodSpecs.git'
 use_frameworks!
 
-platform :ios, '13.0'
+platform :ios, '15.0'
 
 target 'GGNetWorkManagerPublic_Example' do
   pod 'GGNetWorkManagerPublic', :path => '../'
 
-  pod 'QMUIKit', '~> 4.8.0'
+  pod 'QMUIKit', :git => 'https://github.com/CloudlessMoon/QMUI_iOS.git', :branch => 'master'
 
   target 'GGNetWorkManagerPublic_Tests' do
     inherit! :search_paths

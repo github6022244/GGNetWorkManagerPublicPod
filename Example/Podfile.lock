@@ -1,11 +1,11 @@
 PODS:
-  - GGAFNetworking (1.1.0)
-  - GGNetWorkManagerPublic (1.1.2):
+  - GGAFNetworking (1.1.1)
+  - GGNetWorkManagerPublic (1.1.3):
     - GGAFNetworking
     - GGWindowManager
     - GGYTKNetwork
-  - GGWindowManager (0.1.1)
-  - GGYTKNetwork (0.1.0):
+  - GGWindowManager (0.1.3)
+  - GGYTKNetwork (0.1.1):
     - GGAFNetworking
   - QMUIKit (4.8.0):
     - QMUIKit/QMUIComponents (= 4.8.0)
@@ -326,26 +326,33 @@ PODS:
 
 DEPENDENCIES:
   - GGNetWorkManagerPublic (from `../`)
-  - QMUIKit (~> 4.8.0)
+  - QMUIKit (from `https://github.com/CloudlessMoon/QMUI_iOS.git`, branch `master`)
 
 SPEC REPOS:
-  https://github.com/CocoaPods/Specs.git:
+  https://github.com/github6022244/GGPodSpecs.git:
     - GGAFNetworking
     - GGWindowManager
     - GGYTKNetwork
-    - QMUIKit
 
 EXTERNAL SOURCES:
   GGNetWorkManagerPublic:
     :path: "../"
+  QMUIKit:
+    :branch: master
+    :git: https://github.com/CloudlessMoon/QMUI_iOS.git
+
+CHECKOUT OPTIONS:
+  QMUIKit:
+    :commit: 6c2a91921d24e8fce03db137f726774187da00a3
+    :git: https://github.com/CloudlessMoon/QMUI_iOS.git
 
 SPEC CHECKSUMS:
-  GGAFNetworking: 336e7c93c1c8dfe73b8798aea27227c8828b5cc7
-  GGNetWorkManagerPublic: 418ad2386e360318ccc2a16daf20b6974d8e16eb
-  GGWindowManager: 8ac51a5fd7e30605ac7a2550eb3362bc9565f969
-  GGYTKNetwork: c0ce6ff91909d6d9ab99c9690a6a089aa6555943
-  QMUIKit: 3c622fe3c55c0dccfad750634bd9ee5e7ade9a53
+  GGAFNetworking: 5fa21b3d60e7762a582d21b67286d2e5baf74ab3
+  GGNetWorkManagerPublic: 166a7f8a847ce109ab9f45f7f7511e542e4b3fd4
+  GGWindowManager: 1cb7ac0f1469c728d0214d49093bc821e1dc8167
+  GGYTKNetwork: 47643bbf34d23e4c2a8a12fcd9389bbc002c681e
+  QMUIKit: 525d066263f3b99eed6eca3ecdc0b0ab60df6a66
 
-PODFILE CHECKSUM: 9c9b6828be7716c89e4fb99c7b4781c9032d383b
+PODFILE CHECKSUM: 87a1d228569663abc2d2c82aa5b701e2b1d9ec67
 
 COCOAPODS: 1.17.0
