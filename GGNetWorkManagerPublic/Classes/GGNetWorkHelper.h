@@ -6,7 +6,11 @@
 //
 
 #import <UIKit/UIKit.h>
+#ifdef SWIFT_PACKAGE
+#import <YTKBaseRequest.h>
+#else
 #import <GGYTKNetwork/YTKBaseRequest.h>
+#endif
 
 NS_ASSUME_NONNULL_BEGIN
 

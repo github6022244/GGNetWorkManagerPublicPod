@@ -8,8 +8,14 @@
 #import "GGNetWorkHelper.h"
 #import "GGNetWorkManager.h"
 #import "YTKBaseRequest+AnimatingAccessory.h"
+
+#ifdef SWIFT_PACKAGE
+#import <YTKNetworkConfig.h>
+#import <UIWindow+GG.h>
+#else
 #import <GGYTKNetwork/YTKNetworkConfig.h>
-#import "UIWindow+GG.h"
+#import <GGWindowManager/UIWindow+GG.h>
+#endif
 
 @implementation GGNetWorkHelper
 

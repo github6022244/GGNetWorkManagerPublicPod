@@ -7,12 +7,18 @@
 
 #import "GGNetWorkManager.h"
 #import "GGNetWorkManagerDefine.h"
-#import <GGYTKNetwork/YTKNetworkConfig.h>
-#import <GGYTKNetwork/YTKRequest.h>
 #import "GGNetworkCacheDirPathFilter.h"
 #import "YTKChainRequest+AnimatingAccessory.h"
 #import "YTKBatchRequest+AnimatingAccessory.h"
 #import "YTKBaseRequest+AnimatingAccessory.h"
+
+#ifdef SWIFT_PACKAGE
+#import <YTKNetworkConfig.h>
+#import <YTKRequest.h>
+#else
+#import <GGYTKNetwork/YTKNetworkConfig.h>
+#import <GGYTKNetwork/YTKRequest.h>
+#endif
 
 #define GGNetWorkManagerShareInstance [GGNetWorkManager share]
 

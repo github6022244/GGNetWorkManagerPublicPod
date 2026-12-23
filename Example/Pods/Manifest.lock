@@ -1,6 +1,6 @@
 PODS:
   - GGAFNetworking (1.1.1)
-  - GGNetWorkManagerPublic (1.1.3):
+  - GGNetWorkManagerPublic (1.1.4):
     - GGAFNetworking
     - GGWindowManager
     - GGYTKNetwork
@@ -348,11 +348,11 @@ CHECKOUT OPTIONS:
 
 SPEC CHECKSUMS:
   GGAFNetworking: 5fa21b3d60e7762a582d21b67286d2e5baf74ab3
-  GGNetWorkManagerPublic: 166a7f8a847ce109ab9f45f7f7511e542e4b3fd4
+  GGNetWorkManagerPublic: d8f3affc258a93370b7a8f9f1d3ff599350828a0
   GGWindowManager: 1cb7ac0f1469c728d0214d49093bc821e1dc8167
   GGYTKNetwork: 47643bbf34d23e4c2a8a12fcd9389bbc002c681e
   QMUIKit: 525d066263f3b99eed6eca3ecdc0b0ab60df6a66
 
-PODFILE CHECKSUM: 87a1d228569663abc2d2c82aa5b701e2b1d9ec67
+PODFILE CHECKSUM: 61c94f20cf08d03bc34fcb3e41812bf9f0a9a290
 
 COCOAPODS: 1.17.0

@@ -6,8 +6,13 @@
 //
 
 #import <Foundation/Foundation.h>
-#import <GGAFNetworking/AFNetworking.h>
 #import "GGNetWorkManagerDefine.h"
+
+#ifdef SWIFT_PACKAGE
+#import <AFNetworking.h>
+#else
+#import <GGAFNetworking/AFNetworking.h>
+#endif
 
 
 #pragma mark --- GGNetWorkManager

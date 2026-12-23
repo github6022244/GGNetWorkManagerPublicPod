@@ -8,7 +8,12 @@
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import <objc/runtime.h>
+
+#ifdef SWIFT_PACKAGE
+#import <AFHTTPSessionManager.h>
+#else
 #import <GGAFNetworking/AFHTTPSessionManager.h>
+#endif
 
 #pragma mark ------------------------- ENUM -------------------------
 // 指定的接口环境

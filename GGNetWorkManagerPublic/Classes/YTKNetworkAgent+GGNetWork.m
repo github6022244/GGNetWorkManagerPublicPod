@@ -7,10 +7,15 @@
 
 #import "YTKNetworkAgent+GGNetWork.h"
 #import <objc/runtime.h>
-#import <GGAFNetworking/AFHTTPSessionManager.h>
 #import "GGNetWorkManager.h"
 #import "GGNetWorkHelper.h"
-#import "GGNetworkManagerDefine.h"
+#import "GGNetWorkManagerDefine.h"
+
+#ifdef SWIFT_PACKAGE
+#import <AFHTTPSessionManager.h>
+#else
+#import <GGAFNetworking/AFHTTPSessionManager.h>
+#endif
 
 @implementation YTKNetworkAgent (GGNetWork)
 

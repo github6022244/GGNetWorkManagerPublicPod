@@ -1,0 +1,24 @@
+{
+  "originHash" : "2e635894a8c1e6d41955e39eb6f838c3a5cefc906942657b2e159ed74de862cc",
+  "pins" : [
+    {
+      "identity" : "ggafnetworking",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/github6022244/GGAFNetworking.git",
+      "state" : {
+        "revision" : "99ad8e6c4750b2861e12539175443d5d72c2691c",
+        "version" : "1.1.2"
+      }
+    },
+    {
+      "identity" : "ggytknetwork",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/github6022244/GGYTKNetwork.git",
+      "state" : {
+        "revision" : "1b5d21d41b0ef31e507b415b4004c4abd89b13a7",
+        "version" : "0.1.2"
+      }
+    }
+  ],
+  "version" : 3
+}

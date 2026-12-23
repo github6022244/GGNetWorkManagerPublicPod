@@ -1,6 +1,6 @@
 {
   "name": "GGNetWorkManagerPublic",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "summary": "GGNetWorkManager",
   "description": "iOS 网络管理器 GGNetWorkManager公有库",
   "homepage": "https://github.com/github6022244/GGNetWorkManagerPublicPod",
@@ -13,7 +13,7 @@
   },
   "source": {
     "git": "https://github.com/github6022244/GGNetWorkManagerPublicPod.git",
-    "tag": "1.1.3"
+    "tag": "1.1.4"
   },
   "platforms": {
     "ios": "15.0"

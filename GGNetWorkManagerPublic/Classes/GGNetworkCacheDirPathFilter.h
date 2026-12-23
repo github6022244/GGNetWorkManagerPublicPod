@@ -6,8 +6,17 @@
 //
 
 #import <Foundation/Foundation.h>
+
+#ifdef SWIFT_PACKAGE
+// SPM：头文件平铺，去掉模块目录前缀
+#import <YTKNetworkConfig.h>
+#import <YTKBaseRequest.h>
+#else
+// CocoaPods：保留pod模块路径前缀
 #import <GGYTKNetwork/YTKNetworkConfig.h>
 #import <GGYTKNetwork/YTKBaseRequest.h>
+#endif
+
 
 NS_ASSUME_NONNULL_BEGIN
 
