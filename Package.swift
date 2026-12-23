@@ -16,8 +16,8 @@ let package = Package(
         // 对应podspec依赖，发布使用远端git地址；本地调试改为 .package(path:"../GGAFNetworking")
         .package(url: "https://github.com/github6022244/GGAFNetworking.git", from: "1.1.2"),
         .package(url: "https://github.com/github6022244/GGYTKNetwork.git", from: "0.1.2"),
-        // .package(url: "https://github.com/github6022244/GGWindowManager.git", from: "0.1.5")
-        .package(path: "../GGWindowManager")
+        .package(url: "https://github.com/github6022244/GGWindowManager.git", from: "0.1.6")
+        // .package(path: "../GGWindowManager")
     ],
     targets: [
         .target(
