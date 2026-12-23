@@ -31,8 +31,7 @@ let package = Package(
             publicHeadersPath: ".",
             linkerSettings: [
                 .linkedFramework("UIKit", .when(platforms: [.iOS])),
-                .linkedFramework("Foundation", .when(platforms: [.iOS])),
-                .unsafeFlags(["-ObjC"], .when(platforms: [.iOS]))
+                .linkedFramework("Foundation", .when(platforms: [.iOS]))
             ]
         )
     ]
